@@ -106,4 +106,4 @@ Desventajas:
 
 
 
-### Puedo ser atendido por 60 dias despues de no pagar.
+### - Puedo ser atendido por 60 dias despues de no pagar.
