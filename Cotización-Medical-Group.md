@@ -1,5 +1,3 @@
-# Cotización Medical Group
-
 - `Gestión de Pacientes`: Registro y seguimiento de la información de los pacientes, historiales médicos, citas, etc. `(SI)`
 
 - `Gestión de Citas`: Programación y seguimiento de citas médicas. `(SI)`
