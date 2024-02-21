@@ -150,6 +150,8 @@ El módulo de Recursos Humanos (RRHH) para Medical Group es una parte integral d
 
 ## Historias clinicas
 
+El módulo de historias clínicas en una app móvil del cliente de un Medical Group es una funcionalidad clave diseñada para centralizar y gestionar toda la documentación médica y el historial de salud de un paciente. Este módulo permite a los usuarios subir, acceder y compartir su documentación médica de manera segura y eficiente
+
 ## Laboratorios online
 
 ## Gestión de consultas y tratamientos
