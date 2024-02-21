@@ -53,18 +53,44 @@ El módulo de contabilidad en la aplicación para Medical Group sería una herra
 
 El módulo de caja en la aplicación para Medical Group es un componente crucial diseñado para gestionar todas las transacciones de efectivo y equivalentes de efectivo, tanto entrantes como salientes, relacionadas con el día a día de la operación de la empresa. Este módulo facilita la gestión eficiente de los flujos de caja, asegurando que la empresa mantenga un control adecuado sobre sus recursos financieros.
 
+- Apertura de caja
+- Ingreso de banco
+- Egresos a banco
+- Tipos de pagos
+- Fraccionamiento de monedas
+- Pago de servicios
+- Pago a proveedores
+- Recepcion de pago de clientes.
+
 ## Facturación
 
 Para Medical Group, un módulo de facturación que se integre con el Sistema de Impuestos Nacionales (SIAT) en Bolivia es vital para garantizar el cumplimiento tributario, automatizar procesos y mejorar la eficiencia operativa. Este módulo facilitaría la emisión de facturas conforme a las regulaciones bolivianas, asegurando la correcta aplicación de impuestos y la comunicación fluida con el SIAT. 
+
+- Emision de factura en impuestos nacionales
+- Libro de Ventas
+- Libro de compras
 
 ## Gestion de almacenes
 
 El módulo de almacenes nos permite saber en tiempo real el estado de nuestros almacenes. El lugar especifico, estructurado y planificado para custodiar, proteger y controlar los bienes de activo fijo o variable de la empresa, antes de ser requeridos para la administración, la producción o la venta de artículos o mercancías.
 
+- Creación de almacenes, capacidades y alertas.
+- Gestion de activos
+- Gestion de fungibles
+- Gestion de insumos
+- Depreciacion de activos
+- Asignacion de activos fungibles al personal
+- Solicutid de activos y fungibles del personal
+- Cotizaciones.
+- Proceso de Compras  
+- Proceso de Ventas
+- Plan de pagos configurable.
+
+
 
 ## Recursos Humanos
 
-El módulo de Recursos Humanos (RRHH) para Medical Group es una parte integral de la gestión empresarial, diseñado para automatizar y optimizar todos los procesos relacionados con el personal. Este módulo debe ser robusto y flexible, capaz de manejar desde la contratación hasta la retirada de los empleados, pasando por la gestión de nóminas, beneficios, formación y desarrollo. ç
+El módulo de Recursos Humanos (RRHH) para Medical Group es una parte integral de la gestión empresarial, diseñado para automatizar y optimizar todos los procesos relacionados con el personal. Este módulo debe ser robusto y flexible, capaz de manejar desde la contratación hasta la retirada de los empleados, pasando por la gestión de nóminas, beneficios, formación y desarrollo. 
 
 ### Sub-Módulos
 
