@@ -102,6 +102,9 @@ El módulo de almacenes nos permite saber en tiempo real el estado de nuestros a
 
 ## Recursos Humanos
 
+![image](https://github.com/MedicalGroupBolivia/.github/assets/7370358/af501f80-1c71-41bc-881e-f9b0fd94f813)
+
+
 El módulo de Recursos Humanos (RRHH) para Medical Group es una parte integral de la gestión empresarial, diseñado para automatizar y optimizar todos los procesos relacionados con el personal. Este módulo debe ser robusto y flexible, capaz de manejar desde la contratación hasta la retirada de los empleados, pasando por la gestión de nóminas, beneficios, formación y desarrollo. 
 
 
