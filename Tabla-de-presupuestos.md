@@ -1,5 +1,7 @@
 
-## Cotizacion con facturacion por API
+## Cotizacion con facturacion por API:
+
+Facturacion con Api quiere decir que nos integramos em una empresa de terceros para emitir la factura en impuestos, esto tiene un costo mensual.
 
 
 |MODULO	                                    |T. Desarrollo	 |T.Paralelo             |	COSTO	    | C. ETAPA          |
@@ -28,7 +30,10 @@
 
 
 
-## Cotizacion con facturacion directa con el SIAT
+## Cotizacion con facturacion directa con el SIAT:
+
+Facturacion directa quiere decir que nos integramos directamente con impuestos nacionales para emitir la factura , esto tiene un costo único de desarrollo pero tiene mayor complejidad y requiere aprobacion por impuetos nacionales.
+
 
 
 |MODULO	                                    |T. Desarrollo	 |T.Paralelo             |	COSTO	    | C. ETAPA          |
