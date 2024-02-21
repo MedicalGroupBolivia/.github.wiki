@@ -12,6 +12,8 @@ Solucionar los problemas de las cajas de salud en relacion a sus beneficiarios:
 
 ## Usuarios roles y permisos
 
+![UsuarioRegistro](https://user-images.githubusercontent.com/69025139/200257257-457f3280-2fcc-49ee-ba30-3c18f24dd692.gif)
+
 ## Gestion de clientes (CRM)
 
 - **Automatización de Altas y Bajas:** Crear un proceso fluido que permita a los usuarios crear o cancelar seguros de salud de manera sencilla a través de la aplicación.
