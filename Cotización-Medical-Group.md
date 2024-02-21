@@ -12,7 +12,10 @@ Solucionar los problemas de las cajas de salud en relacion a sus beneficiarios:
 
 ## Usuarios roles y permisos
 
-![UsuarioRegistro](https://user-images.githubusercontent.com/69025139/200257257-457f3280-2fcc-49ee-ba30-3c18f24dd692.gif)
+Para llevar una buena gestion de lo que ocurre en un software informático es indispensable el desarrollo de un módulo de registro, edición, bloqueo, baja y seguimientos de usuarios.
+
+En este caso el usuario administrador ingresa al apartado usuarios, al ingresar podrá ver un listado de los usuarios del sistema y si tiene los respectivos permisos, podrá crear nuevos y ver en forma de tabla.
+
 
 ## Gestion de clientes (CRM)
 
