@@ -17,6 +17,7 @@ En este caso el usuario administrador ingresa al apartado usuarios, al ingresar 
 
 ## Gestion de clientes (CRM)
 
+![8a0f58bd-8d32-4352-a329-967b3134ff5c](https://github.com/MedicalGroupBolivia/.github/assets/7370358/2c474ef3-4dbc-415b-926d-803b8ba52c3d)
 
 
 - **Automatización de Altas y Bajas:** Crear un proceso fluido que permita a los usuarios crear o cancelar seguros de salud de manera sencilla a través de la aplicación.
