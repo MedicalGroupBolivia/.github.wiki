@@ -57,7 +57,10 @@ El módulo de caja en la aplicación para Medical Group es un componente crucial
 
 Para Medical Group, un módulo de facturación que se integre con el Sistema de Impuestos Nacionales (SIAT) en Bolivia es vital para garantizar el cumplimiento tributario, automatizar procesos y mejorar la eficiencia operativa. Este módulo facilitaría la emisión de facturas conforme a las regulaciones bolivianas, asegurando la correcta aplicación de impuestos y la comunicación fluida con el SIAT. 
 
-## Inventario
+## Gestion de almacenes
+
+El módulo de almacenes nos permite saber en tiempo real el estado de nuestros almacenes. El lugar especifico, estructurado y planificado para custodiar, proteger y controlar los bienes de activo fijo o variable de la empresa, antes de ser requeridos para la administración, la producción o la venta de artículos o mercancías.
+
 
 ## Recursos Humanos
 
