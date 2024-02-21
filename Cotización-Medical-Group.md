@@ -28,7 +28,10 @@ En este caso el usuario administrador ingresa al apartado usuarios, al ingresar 
 
 ## Producción
 
+![image](https://github.com/MedicalGroupBolivia/.github/assets/7370358/1e073bc6-1451-4b24-8698-5b862670f428)
+
 Para el área de producción en Medical Group, que se encarga de la gestión de médicos, especialidades, agenda de citas, análisis clínico y laboratorio, es crucial desarrollar un módulo específico que integre todas estas funciones de manera eficiente y efectiva. Este módulo debe estar diseñado para facilitar la operación diaria, mejorar la experiencia del paciente, y optimizar los recursos disponibles
+
 
 ## App móvil del cliente
 
