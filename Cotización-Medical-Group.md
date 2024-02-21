@@ -34,6 +34,8 @@ Para el área de producción en Medical Group, que se encarga de la gestión de 
 
 ## Contabilidad
 
+
+
 El módulo de contabilidad en la aplicación para Medical Group sería una herramienta esencial para gestionar de manera eficiente todas las transacciones financieras relacionadas con los seguros de salud. Este módulo estaría diseñado para automatizar y facilitar procesos contables, asegurando una gestión financiera precisa y transparente.
 
 - Plan único de cuentas (PUC)
