@@ -66,7 +66,7 @@ El módulo de almacenes nos permite saber en tiempo real el estado de nuestros a
 
 El módulo de Recursos Humanos (RRHH) para Medical Group es una parte integral de la gestión empresarial, diseñado para automatizar y optimizar todos los procesos relacionados con el personal. Este módulo debe ser robusto y flexible, capaz de manejar desde la contratación hasta la retirada de los empleados, pasando por la gestión de nóminas, beneficios, formación y desarrollo. ç
 
-# Módulos
+### Módulos
 
 - Organigrama empresarial
 - Gestion de cargos
