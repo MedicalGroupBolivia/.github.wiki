@@ -34,6 +34,7 @@ Para el área de producción en Medical Group, que se encarga de la gestión de 
 
 ## Contabilidad
 
+![Screenshot_2024-02-21-01-36-29-672-edit_com miui gallery](https://github.com/MedicalGroupBolivia/.github/assets/7370358/45ee960d-345e-4430-a538-cedfee020b1d)
 
 
 El módulo de contabilidad en la aplicación para Medical Group sería una herramienta esencial para gestionar de manera eficiente todas las transacciones financieras relacionadas con los seguros de salud. Este módulo estaría diseñado para automatizar y facilitar procesos contables, asegurando una gestión financiera precisa y transparente.
