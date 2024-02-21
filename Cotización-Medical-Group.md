@@ -26,6 +26,24 @@ Solucionar los problemas de las cajas de salud en relacion a sus beneficiarios:
 
 ## Contabilidad
 
+El módulo de contabilidad en la aplicación para Medical Group sería una herramienta esencial para gestionar de manera eficiente todas las transacciones financieras relacionadas con los seguros de salud. Este módulo estaría diseñado para automatizar y facilitar procesos contables, asegurando una gestión financiera precisa y transparente.
+
+- Plan único de cuentas (PUC)
+- Gestión de centros de costos (CxC)
+- Apertura y cierre de gestión.
+- Asientos contables manuales.
+- Asientos contables automáticos.
+- API de asientos contables para integración con otros sistemas.
+- Libro diario
+- Libro Mayor
+- Balance General
+- Estado de resultados
+- Sumas y saldos
+- Evolucion de patrimonio
+- Manejo de presupuesto
+
+
+
 ## Caja
 
 ## Facturación
