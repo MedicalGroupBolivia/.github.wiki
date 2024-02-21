@@ -1,4 +1,7 @@
 
+![image](https://github.com/MedicalGroupBolivia/.github/assets/7370358/820284f1-24f3-4d42-9475-478bde03ba85)
+
+
 Médical group se encuentra trabajando como una Cooperativa de salud única en Bolivia. Inició a travez de la ASUSS.
 Enfocado a profesionales y micro-empresas que no estan afiliadas a ningún seguro de salud gremiales y transportistas.
 
