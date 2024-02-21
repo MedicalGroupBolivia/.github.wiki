@@ -17,6 +17,8 @@ En este caso el usuario administrador ingresa al apartado usuarios, al ingresar 
 
 ## Gestion de clientes (CRM)
 
+
+
 - **Automatización de Altas y Bajas:** Crear un proceso fluido que permita a los usuarios crear o cancelar seguros de salud de manera sencilla a través de la aplicación.
 - **Seguimiento Personalizado:** Desarrollar herramientas para el seguimiento continuo de los asegurados, incluyendo alertas de vencimiento, renovación automática y comunicación directa.
 - **Portal de cliente:** Permitir a los clientes gestionar sus seguros, ver detalles de su plan, historial de pagos, servicios utilizados, etc..
