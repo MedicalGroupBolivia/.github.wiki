@@ -49,6 +49,9 @@ Para el área de producción en Medical Group, que se encarga de la gestión de 
 
 La app móvil del cliente de un Medical Group es una aplicación diseñada para mejorar la experiencia de los pacientes al interactuar con un grupo médico o una red de atención médica. Esta aplicación sirve como una plataforma centralizada que permite a los usuarios acceder a una amplia gama de servicios y funcionalidades relacionadas con su atención médica. 
 
+![ezgif-5-da0602e624](https://github.com/MedicalGroupBolivia/.github/assets/7370358/a3c6b5f5-c492-4e4a-aa99-dd1915833c6a)
+
+
 
 ## Contabilidad
 
