@@ -186,4 +186,4 @@ El módulo de gestión de consultas y tratamientos en una aplicación médica es
 
 En la siguiente sección, desglosaré cuidadosamente los precios por módulo y etapas, garantizando transparencia y claridad en cada aspecto del proceso de desarrollo:
 
-Para poder ver el desglose completo de click aqui
+Para poder ver el desglose completo de click [Aquí Tabla-de-presupuestos](Tabla-de-presupuestos)
