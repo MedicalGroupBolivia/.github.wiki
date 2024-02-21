@@ -180,3 +180,10 @@ El módulo de gestión de consultas y tratamientos en una aplicación médica es
 **Recordatorios de Citas:** Envía recordatorios automáticos a los pacientes antes de sus citas programadas, ya sea a través de notificaciones push en la aplicación, mensajes de texto o correos electrónicos, ayudando a reducir las tasas de ausencias.
 
 **Historial de Consultas:** Mantiene un registro detallado del historial de consultas de cada paciente, incluyendo fechas, médicos consultados, diagnósticos, tratamientos prescritos y recomendaciones médicas.
+
+
+## Precios
+
+En la siguiente sección, desglosaré cuidadosamente los precios por módulo y etapas, garantizando transparencia y claridad en cada aspecto del proceso de desarrollo:
+
+Para poder ver el desglose completo de click aqui
