@@ -3,6 +3,8 @@ Con la etapa # 1 el sistema ya es funcional y los pacientes podran solicitar su 
 
 El precio total sería de `$us 38.000,00` con integracion directa a impuestos nacionales y de `$us 35.000,00` con un servicio de terceros.
 
+Tiempo aproximado `7 meses`
+
 ## Cotizacion con facturacion por API:
 
 Facturacion con Api quiere decir que nos integramos em una empresa de terceros para emitir la factura en impuestos, esto tiene un costo mensual.
