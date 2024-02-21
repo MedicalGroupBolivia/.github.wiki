@@ -84,6 +84,9 @@ Para Medical Group, un módulo de facturación que se integre con el Sistema de 
 
 ## Gestion de almacenes
 
+![image](https://github.com/MedicalGroupBolivia/.github/assets/7370358/7373d812-17a4-42af-9f61-8474aaa35570)
+
+
 El módulo de almacenes nos permite saber en tiempo real el estado de nuestros almacenes. El lugar especifico, estructurado y planificado para custodiar, proteger y controlar los bienes de activo fijo o variable de la empresa, antes de ser requeridos para la administración, la producción o la venta de artículos o mercancías.
 
 - Creación de almacenes, capacidades y alertas.
