@@ -46,6 +46,8 @@ El módulo de contabilidad en la aplicación para Medical Group sería una herra
 
 ## Caja
 
+El módulo de caja en la aplicación para Medical Group es un componente crucial diseñado para gestionar todas las transacciones de efectivo y equivalentes de efectivo, tanto entrantes como salientes, relacionadas con el día a día de la operación de la empresa. Este módulo facilita la gestión eficiente de los flujos de caja, asegurando que la empresa mantenga un control adecuado sobre sus recursos financieros.
+
 ## Facturación
 
 ## Inventario
