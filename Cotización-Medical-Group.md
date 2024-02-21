@@ -10,6 +10,9 @@ Solucionar los problemas de las cajas de salud en relacion a sus beneficiarios:
 
 ## Usuarios roles y permisos
 
+![image](https://github.com/MedicalGroupBolivia/.github/assets/7370358/9af04d72-684d-4e15-b8ae-c19ef98412f8)
+
+
 Para llevar una buena gestion de lo que ocurre en un software informático es indispensable el desarrollo de un módulo de registro, edición, bloqueo, baja y seguimientos de usuarios.
 
 En este caso el usuario administrador ingresa al apartado usuarios, al ingresar podrá ver un listado de los usuarios del sistema y si tiene los respectivos permisos, podrá crear nuevos y ver en forma de tabla.
