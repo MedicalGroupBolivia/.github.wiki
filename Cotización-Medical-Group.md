@@ -172,3 +172,11 @@ El módulo de laboratorios online en una aplicación médica es una característ
 ## Gestión de consultas y tratamientos
 
 
+
+El módulo de gestión de consultas y tratamientos en una aplicación médica es una herramienta integral diseñada para facilitar la planificación, seguimiento y gestión de las citas y tratamientos médicos de los pacientes. Aquí tienes un desglose detallado de sus características:
+
+**Programación de Citas:** Permite a los pacientes solicitar citas médicas en línea, seleccionando la fecha y hora que mejor les convenga desde la comodidad de su dispositivo móvil.
+
+**Recordatorios de Citas:** Envía recordatorios automáticos a los pacientes antes de sus citas programadas, ya sea a través de notificaciones push en la aplicación, mensajes de texto o correos electrónicos, ayudando a reducir las tasas de ausencias.
+
+**Historial de Consultas:** Mantiene un registro detallado del historial de consultas de cada paciente, incluyendo fechas, médicos consultados, diagnósticos, tratamientos prescritos y recomendaciones médicas.
