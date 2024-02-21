@@ -7,9 +7,11 @@ Enfocado a profesionales y micro-empresas que no estan afiliadas a ningún segur
 
 ## Objetivo general
 
-Solucionar los problemas de las cajas de salud en relacion a sus beneficiarios:
+Nos proponemos la creación de una solución móvil ERP/CRM que, con maestría y dedicación, aborde y resuelva las complejas vicisitudes que enfrentan las instituciones de salud en relación con sus distinguidos beneficiarios. Este sofisticado sistema no solo aspira a gestionar, sino también a optimizar, los procesos administrativos y operativos, procurando una atención integral y eficiente para aquellos que confían en la calidad de los servicios de salud.
 
 ## Objetivos específicos
+
+Cumplir con los tiempos y costos pactados en el contrato y desarrollar los siguientes modulos:
 
 ## Usuarios roles y permisos
 
