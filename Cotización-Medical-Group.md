@@ -6,9 +6,7 @@ Enfocado a profesionales y micro-empresas que no estan afiliadas a ningún segur
 
 Solucionar los problemas de las cajas de salud en relacion a sus beneficiarios:
 
-- 
-
-# Módulos
+## Objetivos específicos
 
 ## Usuarios roles y permisos
 
