@@ -64,9 +64,42 @@ El módulo de almacenes nos permite saber en tiempo real el estado de nuestros a
 
 ## Recursos Humanos
 
+El módulo de Recursos Humanos (RRHH) para Medical Group es una parte integral de la gestión empresarial, diseñado para automatizar y optimizar todos los procesos relacionados con el personal. Este módulo debe ser robusto y flexible, capaz de manejar desde la contratación hasta la retirada de los empleados, pasando por la gestión de nóminas, beneficios, formación y desarrollo. ç
+
+# Módulos
+
+- Organigrama empresarial
+- Gestion de cargos
+- Contataciones
+- Control de Asistencia
+- Adelanto de efectivo y prestamos
+- Incrementos salariales
+- Pago de quinquenios
+- Retiro de personal
+- Pago de finiquito
+
+### Planillas mensuales
+
+- Planilla de pago de quincena
+- Planilla de pago de salarios
+- Planilla de provision de pago de aguinaldo
+- Planilla de provision de pago de prima
+- Planilla de provision de pago de finiquito
+- Planilla de provision de pago de quinquenio
+- Planilla de pago de retroactivos
+
+### Planillas no mensuales
+
+- Planilla de pago de aguinaldo
+- Planilla de pago de prima
+- Planilla de pago de finiquito
+- Planilla de pago de quinquenio
+
+
 ## Historias clinicas
 
 ## Laboratorios online
 
 ## Gestión de consultas y tratamientos
+
 
