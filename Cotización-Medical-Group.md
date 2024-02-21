@@ -76,6 +76,9 @@ El módulo de caja en la aplicación para Medical Group es un componente crucial
 
 ## Facturación
 
+![image](https://github.com/MedicalGroupBolivia/.github/assets/7370358/fc3b5265-4466-4cb1-8ca0-3ec71caa6f65)
+
+
 Para Medical Group, un módulo de facturación que se integre con el Sistema de Impuestos Nacionales (SIAT) en Bolivia es vital para garantizar el cumplimiento tributario, automatizar procesos y mejorar la eficiencia operativa. Este módulo facilitaría la emisión de facturas conforme a las regulaciones bolivianas, asegurando la correcta aplicación de impuestos y la comunicación fluida con el SIAT. 
 
 - Emision de factura en impuestos nacionales
