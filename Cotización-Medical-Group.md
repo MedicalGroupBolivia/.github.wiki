@@ -154,6 +154,21 @@ El módulo de historias clínicas en una app móvil del cliente de un Medical Gr
 
 ## Laboratorios online
 
+
+El módulo de laboratorios online en una aplicación médica es una característica que permite a los pacientes acceder a sus resultados de laboratorio de forma remota a través de una plataforma digital. Aquí hay una explicación más detallada sobre este módulo:
+
+**Acceso a Resultados:** Los pacientes pueden ver sus resultados de laboratorio en línea, lo que les permite acceder a información vital sobre su salud desde la comodidad de sus hogares.
+
+**Facilidad de Uso:** La interfaz del módulo de laboratorios online es intuitiva y fácil de usar, lo que permite a los pacientes navegar fácilmente por sus resultados y comprender la información presentada.
+
+**Historial Completo:** Los pacientes pueden acceder a un historial completo de sus resultados de laboratorio anteriores, lo que les permite rastrear su progreso a lo largo del tiempo y comprender mejor su salud.
+
+**Notificaciones Automáticas:** El sistema puede enviar notificaciones automáticas a los pacientes cuando sus resultados de laboratorio estén disponibles, lo que garantiza que estén informados de manera oportuna sobre su estado de salud.
+
+**Seguridad y Privacidad:** Se implementan medidas de seguridad robustas para proteger la confidencialidad de la información del paciente y garantizar que solo tengan acceso a sus propios resultados de laboratorio.
+
+**Comunicación con el Médico:** Los pacientes pueden comunicarse con sus médicos directamente a través de la plataforma si tienen preguntas o inquietudes sobre sus resultados de laboratorio, lo que facilita una atención médica más personalizada y eficiente.
+
 ## Gestión de consultas y tratamientos
 
 
