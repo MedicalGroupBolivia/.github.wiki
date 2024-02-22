@@ -223,7 +223,7 @@ Tiempo aproximado `7 meses`
 
 ## Cotizacion con facturacion por API:
 
-Facturacion con Api quiere decir que nos integramos em una empresa de terceros para emitir la factura en impuestos, esto tiene un costo mensual.
+Facturacion con Api quiere decir que nos integramos en una empresa de terceros para emitir la factura en impuestos, esto tiene un costo mensual.
 
 
 |MODULO	                                    |T. Desarrollo	 |T.Paralelo             |	COSTO	    | C. ETAPA          |
