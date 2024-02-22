@@ -170,6 +170,9 @@ El módulo de historias clínicas en una app móvil del cliente de un Medical Gr
 
 ## Laboratorios online
 
+![image](https://github.com/MedicalGroupBolivia/.github/assets/7370358/18674fd1-f0ea-44d1-9b97-defb0f60aaec)
+
+
 
 El módulo de laboratorios online en una aplicación médica es una característica que permite a los pacientes acceder a sus resultados de laboratorio de forma remota a través de una plataforma digital. Aquí hay una explicación más detallada sobre este módulo:
 
