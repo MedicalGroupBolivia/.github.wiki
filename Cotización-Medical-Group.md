@@ -166,6 +166,9 @@ El módulo de Recursos Humanos (RRHH) para Medical Group es una parte integral d
 
 ## Historias clinicas
 
+![image](https://github.com/MedicalGroupBolivia/.github/assets/7370358/aadd22e4-000b-42db-a6f1-4804f010246f)
+
+
 El módulo de historias clínicas en una app móvil del cliente de un Medical Group es una funcionalidad clave diseñada para centralizar y gestionar toda la documentación médica y el historial de salud de un paciente. Este módulo permite a los usuarios subir, acceder y compartir su documentación médica de manera segura y eficiente
 
 ## Laboratorios online
@@ -190,6 +193,7 @@ El módulo de laboratorios online en una aplicación médica es una característ
 
 ## Gestión de consultas y tratamientos
 
+![image](https://github.com/MedicalGroupBolivia/.github/assets/7370358/ace636ef-484f-48f8-938e-37c36a9856ee)
 
 
 El módulo de gestión de consultas y tratamientos en una aplicación médica es una herramienta integral diseñada para facilitar la planificación, seguimiento y gestión de las citas y tratamientos médicos de los pacientes. Aquí tienes un desglose detallado de sus características:
