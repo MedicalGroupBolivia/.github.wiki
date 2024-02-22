@@ -207,6 +207,9 @@ El módulo de gestión de consultas y tratamientos en una aplicación médica es
 
 ## Precios
 
+![image](https://github.com/MedicalGroupBolivia/.github/assets/7370358/98bb4b3c-4e00-482c-8b96-d7949634b69d)
+
+
 En la siguiente sección, desglosaré cuidadosamente los precios por módulo y etapas, garantizando transparencia y claridad en cada aspecto del proceso de desarrollo:
 
 Para poder ver el desglose completo de click [Aquí Tabla-de-presupuestos](Tabla-de-presupuestos)
